@@ -388,6 +388,10 @@ MultiProvider(providers: [provider1, provider2], child: ...)
 - [Flutter State Management](https://flutter.dev/docs/development/data-and-backend/state-mgmt)
 - [Provider Architecture](https://www.filledstacks.com/post/flutter-architecture-my-provider-implementation-guide/)
 
+##  Licence
+
+Ce projet est développé à des fins pédagogiques.
+
 ---
 
 **Développé avec ❤️ en Flutter + Provider**
